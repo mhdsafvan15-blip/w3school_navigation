@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.parand {
+    display: flex;
+    align-items: center;
+    height: 52px;
+}
+
+.child-one {
+    height: 25px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    color: white;
+    align-items: center;
+
+}
+
+.child-one div {
+    font-size: 12px;
+}
+
+.baby-one {
+    display: flex;
+    width: 99px;
+}
+
+img {
+    height: 43px;
+    width: 45px;
+    margin-left: 20px;
+}
+
+.testing {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-style: inherit;
+    padding-left: 10px;
+}
+
+.testing:hover {
+    color: white;
+    background-color: green;
+}
+
+ol {
+    padding-left: 25px;
+}
+
+.surchbar {
+    padding-top: 5px;
+    padding-right: 40px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    width: 150px
+}
+
+.surchbar {
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+}
+
+.baby-2 {
+    position: relative;
+    width: 150px;
+    left: 20px;
+}
+
+.mn {
+    position: absolute;
+    right: 1px;
+    right: 6px;
+    top: 7px;
+    background-color: white;
+    border: none;
+}
+
+.dark {
+
+    top: 5px;
+    left: 20px;
+    margin: 10px;
+    border: none;
+    background-color: white;
+    margin-left: 30px;
+
+}
+
+.mm {
+    margin-left: 40px;
+}
+
+.hh {
+    margin-left: 40px;
+}
+
+.rr {
+    background-color: green;
+    width: 70px;
+    border-radius: 25px;
+    color: white;
+    border: none;
+    padding: 8px;
+}
+
+.aa {
+    margin-left: 40px;
+}
+
+.bb {
+    margin-left: 40px;
+}
+
+.jj {
+    width: 120px;
+    border-radius: 25px;
+    background-color: lightgreen;
+    display: flex;
+    margin-left: 40px;
+}
+
+.jj a {
+    text-decoration: none;
+    margin-left: 8px;
+    margin-top: 2px;
+}
+
+.testing {
+    height: 100%;
+}
+
+.href {
+    padding-left: 25px;
+    height: 100%;
+    display: flex;
+}
